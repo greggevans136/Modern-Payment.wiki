@@ -2,7 +2,7 @@ In today’s fast-paced economy, global trade is no longer reserved for massive 
 
 ## The Shift to Digital: Redefining Cross-Border Transactions
 
-Delays, high transaction fees, and currency conversion issues often bog down traditional cross-border payments. This inefficiency can deter smaller enterprises from expanding globally. Fortunately, the rise of fast and secure payment systems, particularly through an international mobile wallet[international mobile wallet](https://www.thunes.com/products/accept-mobile-wallets/), is changing that narrative.
+Delays, high transaction fees, and currency conversion issues often bog down traditional cross-border payments. This inefficiency can deter smaller enterprises from expanding globally. Fortunately, the rise of fast and secure payment systems, particularly through an international mobile wallet [international mobile wallet](https://www.thunes.com/products/accept-mobile-wallets/), is changing that narrative.
 
 These mobile wallets simplify transactions by providing a direct, digital way to send and receive money across borders. This technology not only accelerates the payment process but also adds a layer of security that helps build trust between buyers and sellers in different regions. And for businesses navigating the volatility of exchange rates and compliance regulations, this streamlined experience is not just a convenience—it’s a competitive edge.
 
